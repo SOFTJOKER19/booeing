@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Booeing — SkyLuxe Flights</title>
+  <meta name="description" content="Booeing — Premium flight booking, private jets & concierge."/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+   
+:root {
+  --bg:#f6fbff;
+  --card:#ffffff;
+  --primary:#0b4f8a;
+  --accent:#1da1f2;
+  --muted:#556677;
+  --shadow:0 12px 30px rgba(7,22,48,0.08);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial;
+}
+
+*{box-sizing:border-box;}
+body {
+  margin:0;
+  background:linear-gradient(180deg,var(--bg),#e9f4ff);
+  color:#062033;
+  overflow-x:hidden;
+}
+
+/* Layout */
+.container{max-width:1200px;margin:0 auto;padding:20px;}
+a{color:inherit;text-decoration:none}
+
+/* Navbar */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0;flex-wrap:wrap;row-gap:10px}
+.logo{font-weight:800;color:var(--primary);font-size:1.4rem}
+.nav-right{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* Hero */
+.hero{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:10px;flex-wrap:wrap}
+.hero-left{flex:1;min-width:280px;padding:24px;background:rgba(255,255,255,0.9);border-radius:16px;box-shadow:var(--shadow)}
+.eyebrow{display:inline-block;padding:8px 12px;border-radius:999px;background:rgba(13,79,138,0.06);color:var(--primary);font-weight:700;font-size:13px}
+h1{font-size:2.2rem;margin:16px 0 10px;color:var(--primary);line-height:1.1;word-break:break-word}
+.lead{color:var(--muted);margin:0 0 18px;font-size:1rem;line-height:1.45;}
+
+/* Search card */
+.search-card{padding:12px;background:var(--card);border-radius:12px;border:1px solid rgba(7,33,66,0.05);display:flex;gap:8px;flex-wrap:wrap}
+.input{padding:10px 12px;border-radius:10px;border:1px solid rgba(7,33,66,0.1);flex:1;min-width:130px}
+.btn-primary{background:linear-gradient(180deg,var(--primary),#0a66a3);color:#fff;padding:10px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer;transition:0.3s}
+.btn-primary:hover{opacity:0.9}
+
+/* Carousel */
+.hero-right{width:520px;max-width:100%;border-radius:16px;overflow:hidden;position:relative;box-shadow:var(--shadow)}
+.carousel{position:relative;height:420px;width:100%}
+.carousel img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;position:absolute;inset:0;transition:opacity 900ms ease}
+.carousel img.active{opacity:1;position:relative}
+
+/* Features */
+section{margin-top:32px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(7,33,66,0.04);box-shadow:0 6px 18px rgba(7,33,66,0.03);font-size:0.95rem}
+
+/* Video section */
+.video-section{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:30px}
+.video-wrap{flex:1;min-width:300px;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);background:#000}
+.video-wrap video{width:100%;height:100%;display:block;object-fit:cover;max-height:400px}
+.video-section h2{font-size:1.6rem;margin-bottom:10px}
+.video-section p{font-size:1rem;line-height:1.5}
+
+/* Testimonials & Footer */
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:20px}
+footer{margin-top:40px;padding:18px 0;color:var(--muted);font-size:0.9rem}
+footer .tiny{font-size:0.8rem;color:var(--muted)}
+
+/* Animations */
+.fade-up{opacity:0;transform:translateY(12px);animation:fadeUp .7s ease forwards}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+
+/* Responsive Tweaks */
+@media (max-width:1024px){
+  h1{font-size:2rem}
+}
+@media (max-width:768px){
+  .hero{flex-direction:column}
+  .hero-right{height:300px}
+  .video-section{flex-direction:column}
+  .video-wrap video{max-height:260px}
+}
+@media (max-width:480px){
+  h1{font-size:1.6rem}
+  .lead{font-size:0.95rem}
+  .btn-primary{width:100%;text-align:center}
+  .search-card{flex-direction:column}
+  .input{width:100%}
+}
+</style>
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="logo">Booeing</div>
+      <div class="nav-right">
+        
+        <a button class="btn-primary" href="booeing_dribbble_dashboard_bundle/login.html">Login</button></a>
+         <a button class="btn-primary" href="booeing_dribbble_dashboard_bundle/register.html">Get Started</button></a>
+      </div>
+    </nav>
+
+    <main class="hero">
+      <div class="hero-left">
+        <div class="eyebrow">Premium • By Invitation</div>
+        <h1 class="fade-up">Fly private</h1>
+        <p class="lead fade-up">Tailored flights, discreet concierge, and impeccable service. Book private jets or premium cabins with ease.</p>
+
+       
+
+        <div class="features fade-up">
+          <div class="card"><strong>24/7 Concierge</strong><div class="tiny">Personal route planning</div></div>
+          <div class="card"><strong>Seamless Transfers</strong><div class="tiny">Ground & lounge</div></div>
+          <div class="card"><strong>Membership</strong><div class="tiny">Silver • Gold • Platinum</div></div>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="carousel" id="carousel" style="height:420px;position:relative">
+          <!-- images will be inserted by JS for easy swapping -->
+          <img src="Boeing_777X_R6DM3786.jpg" class="active" alt="jet1">
+          <img src="K64711-01_med.jpg" alt="jet2">
+          <img src="American-Airlines-737-800-Flight-Review-7.jpeg" alt="jet3">
+          <div style="position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,0.92);padding:8px 12px;border-radius:999px;border:1px solid rgba(7,33,66,0.04)">
+            <div style="font-weight:800;color:var(--primary)">Booeing Concierge</div>
+            <small style="color:var(--muted)">Private jets & premium service</small>
+          </div>
+        </div>
+      </aside>
+       <div class="search-card fade-up" style="margin-top:12px">
+          <input class="input" id="from" placeholder="From (City or Airport)" />
+          <input class="input" id="to" placeholder="To (City or Airport)" />
+          <button class="btn-primary" onclick="searchNow()">Search</button>
+        </div>
+    </main>
+
+    <!-- Content lower on page -->
+  <center>
+ <div class="container">
+    <nav class="nav">
+      
+      
+       
+        <a button class="btn-primary" href="booeing_dribbble_dashboard_bundle/register.html">Get Started</button>
+         </a>
+      </div>
+    </nav>
+  </center>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div><strong>Booeing</strong><div class="tiny">© Booeing — All rights reserved</div></div>
+        <div class="tiny">contact@booeing.example • +1 (555) 987-6543</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal (simple) -->
+  <div id="modal" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(5,10,20,0.45);z-index:60">
+    <div style="width:420px;background:#fff;border-radius:12px;padding:18px">
+      <div id="modalContent"></div>
+      <div style="display:flex;gap:10px;margin-top:12px;justify-content:flex-end">
+        <button onclick="closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Carousel fade logic
+    (function(){
+      const imgs = Array.from(document.querySelectorAll('#carousel img'));
+      let idx = 0;
+      const len = imgs.length;
+      function show(i){
+        imgs.forEach((el, j)=>{
+          el.classList.toggle('active', j===i);
+        });
+      }
+      // auto change every 4s with fade transition
+      setInterval(()=>{
+        idx = (idx + 1) % len;
+        show(idx);
+      }, 4000);
+    })();
+
+    // Simple interactions
+    function openModal(){document.getElementById('modal').style.display='flex'}
+    function closeModal(){document.getElementById('modal').style.display='none'}
+
+    function searchNow(){
+      const from = document.getElementById('from').value || 'Lagos (LOS)';
+      const to = document.getElementById('to').value || 'London (LHR)';
+      alert('Login to book:\n' + from + ' → ' + to);
+    }
+
+    // reveal animations
+    document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.fade-up').forEach((el,i)=>{el.style.animationDelay=(i*70)+'ms'})})
+  </script>
+</body>
+</html>

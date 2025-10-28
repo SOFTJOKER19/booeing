@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Booeing — Flight Dashboard</title>
+<link rel="stylesheet" href="styles2.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <h1>Booeing Dashboard</h1>
+        
+      </div>
+      <div class="account">
+        <div class="account-text"><div class="small">Account</div><div class="bold"></div></div>
+        <div class="avatar"></div>
+      </div>
+       <button class="btn" type="submit">Signout</button>
+    </header>
+
+    <main class="container">
+      <section class="flights card">
+        <div class="row between">
+          <h2>Available Flights</h2>
+          <div class="muted small">Prices are illustrative</div>
+        </div>
+
+        <ul id="flightsList" class="flights-list"></ul>
+
+        <div class="stats">
+          <div class="stat"><div class="small muted">Average fare</div><div class="big" id="avgFare">$0</div></div>
+          <div class="stat"><div class="small muted">Cheapest</div><div class="big" id="minFare">$0</div></div>
+          <div class="stat"><div class="small muted">Most Expensive</div><div class="big" id="maxFare">$0</div></div>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="card bookings">
+          <h3>Your Bookings</h3>
+          <div id="bookingsList" class="bookings-list muted">No bookings yet — pick a flight to get started.</div>
+        </div>
+
+        <div class="card summary accent">
+          <h3>Quick Summary</h3>
+          <p class="muted">Manage bookings, generate printable tickets (PNG) with a click.</p>
+          <div class="summary-row">
+            <div class="icon">✈️</div>
+            <div>
+              <div class="small muted">Bookings</div>
+              <div class="big" id="bookingsCount">0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card preview">
+          <h3>Ticket Preview</h3>
+          <div id="ticketPreview" class="ticket-preview muted">No ticket to preview. Generate after booking.</div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Booking modal -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-card">
+        <h4 id="modalTitle">Book Flight</h4>
+        <div id="modalInfo" class="muted">...</div>
+        <label class="label">Passenger name</label>
+        <input id="passengerName" class="input" placeholder="Full name" />
+        <div class="row between mt-12">
+          <div class="price" id="modalPrice">$0</div>
+          <div class="row gap">
+            <button id="closeModal" class="btn btn-light">Close</button>
+            <button id="confirmBooking" class="btn btn-primary">Confirm Booking</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer muted">Booeing</footer>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

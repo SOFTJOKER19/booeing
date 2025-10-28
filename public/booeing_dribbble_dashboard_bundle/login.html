@@ -1,0 +1,36 @@
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Booeing — SkyLuxe Login</title><link href="style1.css" rel="stylesheet"></head><body>
+<div class="bg-visual"></div>
+<div class="login-wrap">
+  <div class="login-card card fade-in">
+    <div class="left-panel">
+      <div class="logo">Booeing — SkyLuxe</div>
+      <div class="hint">Access your exclusive flight dashboard</div>
+      <form class="form" id="loginForm" onsubmit="event.preventDefault(); doLogin()">
+        <input id="email" class="input" placeholder="Email address" type="email" required />
+        <input id="password" class="input" placeholder="Password" type="password" required />
+        <div style="display:flex;gap:10px;">
+          <button class="btn" type="submit">Sign In</button>
+          <a href="register.html" class="btn" style="background:transparent;border:1px solid rgba(255,255,255,0.05);color:var(--muted)">Create Account</a>
+        </div>
+        <div id="msg" class="hint" style="color:#ffb4b4"></div>
+      </form>
+      <div class="footer-note">Secure • Encrypted • Private</div>
+  
+    </div>
+  </div>
+</div>
+<script src="auth.js"></script>
+<script>
+function doLogin(){
+  const email = document.getElementById('email').value.trim().toLowerCase();
+  const password = document.getElementById('password').value;
+  const msg = document.getElementById('msg'); msg.textContent='';
+  const res = loginUser(email, password);
+  if(!res.ok){ msg.textContent = res.msg; return; }
+  window.location = 'dashboard.html';
+}
+(function(){ const users = JSON.parse(localStorage.getItem('booeing_users_v1')||'{}'); if(!users['demo@booeing.test']){ registerUser('Demo User','demo@booeing.test','demo123'); } })();
+</script>
+</body></html>
